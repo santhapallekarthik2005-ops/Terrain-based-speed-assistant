@@ -1,0 +1,69 @@
+TERRAIN-BASED SPEED ASSISTANT
+Hardware and Software Specifications
+
+Processing Unit
+Raspberry Pi 5 Model B
+Quad-Core ARM Cortex-A76 Processor
+64-bit Architecture
+Storage
+32GB MicroSD Card
+Camera
+USB Webcam
+Used for real-time terrain image acquisition
+Power Supply
+Raspberry Pi 5 Compatible Power Adapter
+Operating System
+Raspberry Pi OS Bullseye (Linux)
+Programming Language
+Python 3
+Development Tools
+Visual Studio Code
+Terminal / Command Line
+Machine Learning
+TensorFlow
+Keras
+Computer Vision
+OpenCV
+Scientific Computing
+NumPy
+Data Visualization
+Matplotlib
+Model Evaluation
+Scikit-Learn
+Image Processing
+Pillow (PIL)
+Model Architecture
+MobileNetV2 (Transfer Learning)
+Classification Classes
+Pothole
+Smooth Road
+Output
+Terrain Classification
+Confidence Score
+Recommended Vehicle Speed
+Real-Time Terrain Classification
+Pothole Detection
+Speed Recommendation
+Edge AI Deployment
+Offline Processing
+Live Camera Inference
+Raspberry Pi Deployment
+TensorFlow Lite Compatibility
+Dataset Size
+708 Images
+Classification Accuracy
+99%
+Precision
+0.99
+Recall
+0.99
+F1-Score
+0.99
+Inference Speed
+13.68 FPS
+Driver Assistance Systems
+Smart Transportation
+Rural Road Navigation
+Autonomous Vehicle Research
+Edge AI Applications
+Road Safety Monitoring

@@ -1,0 +1,16 @@
+Python
+TensorFlow
+Keras
+OpenCV
+NumPy
+Scikit-Learn
+Matplotlib
+Pillow
+Raspberry Pi 5
+Raspberry Pi OS Bullseye
+Computer Vision
+Deep Learning
+Transfer Learning
+Edge AI
+TensorFlow Lite
+Machine Learning
